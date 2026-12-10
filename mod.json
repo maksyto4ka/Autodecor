@@ -1,24 +1,11 @@
 {
-    "geode": "4.0.0",
-    "version": "1.0.0",
-    "id": "developer.auto-deco-pro",
-    "name": "Auto Deco Pro",
-    "developer": "Developer",
-    "description": "Advanced Auto-Deco generator for Geometry Dash editor with 15 beautiful multi-layered decoration presets. Adds a button to the editor toolbar that opens a style selection menu.",
-    "repository": "https://github.com/example/auto-deco-pro",
-    "gd": {
-        "win": "2.2074",
-        "mac": "2.2074",
-        "android": "2.2074",
-        "ios": "2.2074"
-    },
-    "api": {
-        "include": [
-            "include/*.hpp"
-        ]
-    },
-    "resources": {
-        "files": []
-    },
-    "settings": {}
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "maksyta.autodeco",
+	"name": "AutoDeco",
+	"version": "v1.0.0",
+	"developer": "Maksyta",
+	"description": "Auto-Deco generator for Geometry Dash editor with 15 styles"
 }
